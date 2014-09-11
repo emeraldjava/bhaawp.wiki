@@ -14,10 +14,18 @@ This document outlines the planned changes to pages on the BHAA website. Each pa
 * Retain current BHAA logo and determine consistent colour scheme.
 
 ## <a name="Events"></a> <a href="http://bhaa.ie/events" target="_blank">Events</a>
+The upcoming events page. Can initially be static (ideally dynamic).
 * Provide a specific icon for each race organiser
 * DMcC to define a standard template for each event (name,date,distince,type,location) etc.
+* POC to investigate if url link options can be activated once the event is within 3 months.
+
+## <a name="Event"></a> <a href="http://bhaa.ie/events/dcc-5k-2014/" target="_blank">Events</a>
+A specific event page.
+* Pre race show details, course, registration.
+* Post race show results, photos etc.
 
 ## <a name="Join"></a> <a href="http://bhaa.ie/Results" target="_blank">Results</a>
+Lists the past events
 * Improve the styling of the archived results. Do we need a  year by year tabs?
 
 ## <a name="Leagues"></a> <a href="http://bhaa.ie/Leagues" target="_blank">Leagues</a>
