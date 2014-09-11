@@ -2,6 +2,19 @@
 
 This document outlines the planned changes to pages on the BHAA website.
 
+[[Some Text]] will link to a header named “Some Text”
+e.g.
+
+### Some Text ###
+
+## Pages
+[[Home]]
+[[Events]]
+
+## Home
+
+## Events
+
 |Page|Changes|
 |----|---|-------|
 |[Home](http://bhaa.ie)|home page|
