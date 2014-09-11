@@ -10,8 +10,11 @@ This document outlines the planned changes to pages on the BHAA website. Each pa
 * [Leagues](#Leagues)
 
 ## <a name="Home"></a> <a href="http://bhaa.ie" target="_blank">Home</a>
+* Make it easier for new runners to register for membership and events.
 * Update to use the Enfold workpress theme.
 * Retain current BHAA logo and determine consistent colour scheme.
+* Ensure breadcrumb links on each of the pages.
+* Define a consistent colour/font size for key works such as register, event, results, league.
 
 ## <a name="Events"></a> <a href="http://bhaa.ie/events" target="_blank">Events</a>
 The upcoming events page. Can initially be static (ideally dynamic).
