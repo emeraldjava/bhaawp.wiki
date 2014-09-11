@@ -6,11 +6,11 @@ This document outlines the planned changes to pages on the BHAA website. Each pa
 * [Home](#Home)
 * [Events](#Events)
 
-## <a name="Home"></a> [Home](http://bhaa.ie)
+## <a name="Home"></a> <a href="http://bhaa.ie" target="_blank">Home</a>
 * Update to use the Enfold workpress theme.
 * Retain current BHAA logo and determine consistent colour scheme.
 
-## <a name="Events"></a> [Events](http://bhaa.ie/events)
+## <a name="Events"></a> <a href="http://bhaa.ie/events" target="_blank">Events</a>
 * Provide a specific icon for each race organiser
 * 
 * 
