@@ -17,10 +17,22 @@ Give details of a specific runner
 Displays details of a specific company or team. 
 
 **Supported shortcodes**
-* 1. house_title
+* house_title
 * house_sector
 * house_runner_table
 * house_website_url
+
+# Join
+Displays the registration form to new and renewing members using the event manager shortcode with eventId and #_BOOKINGFORM keyword.
+
+**Supported shortcodes**
+* [event event=137]#_BOOKINGFORM[/event]
+
+# Photos
+Displays flickr albums
+
+**Supported shortcodes**
+* wp_flickr_photosets_getphotos
 
 Defining connection types:
 
