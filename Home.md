@@ -7,20 +7,20 @@ This section outlines the wordpress pages that the site currently uses and the s
 Give details of a specific runner
 
 **Supported shortcodes**
-bhaa_runner_name
-bhaa_runner_standard 
-bhaa_runner_status 
-bhaa_runner_company_name 
-bhaa_runner_results 
+* bhaa_runner_name
+* bhaa_runner_standard 
+* bhaa_runner_status 
+* bhaa_runner_company_name 
+* bhaa_runner_results 
 
 ## House
 Displays details of a specific company or team. 
 
 **Supported shortcodes**
-house_title
-house_sector
-house_runner_table
-house_website_url
+* 1. house_title
+* house_sector
+* house_runner_table
+* house_website_url
 
 Defining connection types:
 
