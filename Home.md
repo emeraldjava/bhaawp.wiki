@@ -1,5 +1,27 @@
 Welcome to the bhaawp wiki which will outline various details of the site!
 
+# Pages
+This section outlines the wordpress pages that the site currently uses and the shortcodes that are available to each of them
+
+## Runner
+Give details of a specific runner
+
+**Supported shortcodes**
+bhaa_runner_name
+bhaa_runner_standard 
+bhaa_runner_status 
+bhaa_runner_company_name 
+bhaa_runner_results 
+
+## House
+Displays details of a specific company or team. 
+
+**Supported shortcodes**
+house_title
+house_sector
+house_runner_table
+house_website_url
+
 Defining connection types:
 
 1. [[DatabaseSchema]]
