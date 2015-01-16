@@ -14,30 +14,30 @@ GenderId	| 2 | 1
 LanguageId	| NULL|	NULL 
 CountryId	| NULL|	NULL 
 StateId	| NULL | NULL 
-Address1		
-Address2		
-Address3		
-Address4		
-AddressPostalCode		
-PhoneHome	52	329
-PhoneWork	1008	329
-PhoneFax	15	4
-PhoneCell		
-EMail		
-MedicalAidName		
-MedicalAidNo		
-MedicalDetails		
-MedicalAllergies		
-MedicalMedication		
-Comments		
-ReplStatus	0	0
-ReplDate	NULL	NULL
-CreateDate	04:03.8	33:19.6
-CreateUser	NULL	NULL
-ModifyUser	NULL	NULL
-ModifyDate	04:03.8	33:19.6
-MergeAthleteId	NULL	NULL
-MemberNo	5143	7713
-AthleteClubId	NULL	NULL
-uName	NULL	NULL
+Address1 | | 		
+Address2 | | 		
+Address3 | | 		
+Address4 | | 		
+AddressPostalCode | | 		
+PhoneHome | 52 | 329
+PhoneWork | 1008 | 329
+PhoneFax | 15 |	4
+PhoneCell | |		
+EMail | |
+MedicalAidName | |		
+MedicalAidNo | |		
+MedicalDetails | |		
+MedicalAllergies | |		
+MedicalMedication | |		
+Comments | |
+ReplStatus | 0 | 0
+ReplDate | NULL | NULL
+CreateDate | 04:03.8 | 33:19.6
+CreateUser | NULL | NULL
+ModifyUser | NULL | NULL
+ModifyDate | 04:03.8 | 33:19.6
+MergeAthleteId | NULL | NULL
+MemberNo | 5143	| 7713
+AthleteClubId | NULL | NULL
+uName | NULL | NULL
 
