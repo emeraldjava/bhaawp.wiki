@@ -1,19 +1,19 @@
 This page documents the mini project to import the BHAA wordpress user and associated meta_data into the RaceTec Athlete table format, which allows a direct export of data from the website to the raceday system.
 
-|Field|Value1|Value2|
-|............|..........|...........|
-|AthleteId|	16275|	16589|
-|FirstName	|P	|P|
-|LastName	|D	|OC|
-|Initials	|-	|-|
-|IDNumber	|5143|	7713|
-|RedworldIdNumber	|NULL|	NULL|
-|DateOfBirth	|00:00.0	|00:00.0|
-|AthleteStatusId	|1|	1|
-|GenderId	|2|	1|
-|LanguageId	|NULL|	NULL|
-|CountryId	|NULL|	NULL|
-|StateId	|NULL	|NULL|
+| Field | Value1 | Value2 |
+| ............ | .......... | ........... |
+| AthleteId|	16275|	16589|
+| FirstName	|P	| P |
+| LastName	|D	| OC |
+| Initials	|-	| - |
+| IDNumber	| 5143 |	7713 |
+| RedworldIdNumber	| NULL | NULL |
+| DateOfBirth	|00:00.0	|00:00.0|
+| AthleteStatusId	| 1 |	1|
+| GenderId	| 2 | 1 |
+| LanguageId	| NULL|	NULL |
+| CountryId	| NULL|	NULL |
+| StateId	| NULL | NULL |
 Address1		
 Address2		
 Address3		
