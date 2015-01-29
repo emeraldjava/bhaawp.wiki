@@ -44,3 +44,6 @@ uName | NULL | NULL |
 h1. RaceTec Fields
 
 AthleteId	FirstName	LastName	Initials	IDNumber	RedworldIdNumber	DateOfBirth	AthleteStatusId	GenderId	LanguageId	CountryId	StateId	Address1	Address2	Address3	Address4	AddressPostalCode	PhoneHome	PhoneWork	PhoneFax	PhoneCell	EMail	MedicalAidName	MedicalAidNo	MedicalDetails	MedicalAllergies	MedicalMedication	Comments	ReplStatus	ReplDate	CreateDate	CreateUser	ModifyUser	ModifyDate	MergeAthleteId	MemberNo	AthleteClubId	uName
+
+Use the Quick Import tools to bulk import the Athlete details.
+Use Quicl Capture to assign runners numbers for each event.
