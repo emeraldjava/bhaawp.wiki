@@ -1,19 +1,3 @@
-Welcome to Ubuntu 13.04 (GNU/Linux 3.8.0-21-generic x86_64)
-
- * Documentation:  https://help.ubuntu.com/
-
-  System information as of Fri May 29 18:46:02 IST 2015
-
-  System load:  0.01               Processes:           80
-  Usage of /:   13.3% of 32.48GB   Users logged in:     0
-  Memory usage: 46%                IP address for eth0: 212.126.59.178
-  Swap usage:   0%
-
-  Graph this data and manage this system at:
-    https://landscape.canonical.com/
-
-Last login: Fri May 29 18:07:17 2015 from 5.158.213.10
-root@www:~# more /etc/mysql/my.cnf 
 #
 # The MySQL database server configuration file.
 #
