@@ -1,3 +1,53 @@
+The mysqltuner.pl generates mysql preformance tweeks
+
+	 root@www:~# ./mysqltuner.pl 
+	 >>  MySQLTuner 1.4.0 - Major Hayden <major@mhtx.net>
+	 >>  Bug reports, feature requests, and downloads at http://mysqltuner.com/
+	 >>  Run with '--help' for additional options and output filtering
+	[OK] Logged in using credentials from debian maintenance account.
+	[OK] Currently running supported MySQL version 5.5.34-0ubuntu0.13.04.1
+	[OK] Operating on 64-bit architecture
+
+	-------- Storage Engine Statistics -------------------------------------------
+	[--] Status: +ARCHIVE +BLACKHOLE +CSV -FEDERATED +InnoDB +MRG_MYISAM 
+	[--] Data in MyISAM tables: 21M (Tables: 49)
+	[--] Data in InnoDB tables: 35M (Tables: 18)
+	[--] Data in PERFORMANCE_SCHEMA tables: 0B (Tables: 17)
+	[!!] Total fragmented tables: 24
+
+	-------- Security Recommendations  -------------------------------------------
+	[!!] User '@localhost' has no password set.
+	[!!] User '@www' has no password set.
+
+	-------- Performance Metrics -------------------------------------------------
+	[--] Up for: 24m 51s (3K q [2.502 qps], 265 conn, TX: 10M, RX: 465K)
+	[--] Reads / Writes: 98% / 2%
+	[--] Total buffers: 192.0M global + 2.7M per thread (151 max threads)
+	[OK] Maximum possible memory usage: 597.8M (60% of installed RAM)
+	[OK] Slow queries: 0% (0/3K)
+	[OK] Highest usage of available connections: 1% (2/151)
+	[OK] Key buffer size / total MyISAM indexes: 16.0M/12.8M
+	[!!] Key buffer hit rate: 66.1% (40K cached / 13K reads)
+	[OK] Query cache efficiency: 40.2% (1K cached / 2K selects)
+	[OK] Query cache prunes per day: 0
+	[OK] Sorts requiring temporary tables: 0% (0 temp sorts / 565 sorts)
+	[OK] Temporary tables created on disk: 25% (112 on disk / 448 total)
+	[OK] Thread cache hit rate: 99% (2 created / 265 connections)
+	[OK] Table cache hit rate: 24% (109 open / 449 opened)
+	[OK] Open file limit used: 14% (147/1K)
+	[OK] Table locks acquired immediately: 100% (1K immediate / 1K locks)
+	[OK] InnoDB buffer pool / data size: 128.0M/35.1M
+	[OK] InnoDB log waits: 0
+	-------- Recommendations -----------------------------------------------------
+	General recommendations:
+	    Run OPTIMIZE TABLE to defragment tables for better performance
+	    MySQL started within last 24 hours - recommendations may be inaccurate
+	    Enable the slow query log to troubleshoot bad queries 
+
+To list the mysqld settings
+
+     mysqld --help --verbose
+
 To find the mysql config file
 
 	root@www:~# sudo find / -name "*.cnf"
