@@ -12,7 +12,7 @@ To find the mysql config file
 
 The original config file
 
-[client]
+	[client]
 	port		= 3306
 	socket		= /var/run/mysqld/mysqld.sock
 
