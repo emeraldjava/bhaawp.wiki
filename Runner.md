@@ -1,32 +1,27 @@
 # Runner
-Give details of a specific runner
 
-**Supported shortcodes**
-* bhaa_runner_name
+The BHAA runner uses the __wp_user__ data and has custom meta data fields
+
+## Meta Data Fields
+
+The custom bhaa meta fields are
+
+* bhaa_runner_firstname
+* bhaa_runner_lastname
 * bhaa_runner_standard
 * bhaa_runner_status
-* bhaa_runner_company_name
-* bhaa_runner_results
+* bhaa_runner_dateofbirth
+* bhaa_runner_mobilephone
+* bhaa_runner_dateofrenewal;
 
 # User Data
-
 - metadata fields store the name value pairs below
 - p2p is used to link a runner to a house (aka company/sector team).
 
-## User Meta Data Fields
+## Edit Runner Pages
 
-	const BHAA_RUNNER_ADDRESS1 = 'bhaa_runner_address1';
-	const BHAA_RUNNER_ADDRESS2 = 'bhaa_runner_address2';
-	const BHAA_RUNNER_ADDRESS3 = 'bhaa_runner_address3';
+An admin user can edit all the meta-fields for a runner.
 
-	const BHAA_RUNNER_FIRSTNAME = 'bhaa_runner_firstname'; - wp
-	const BHAA_RUNNER_LASTNAME = 'bhaa_runner_lastname'; - wp
+![Edit Runner](https://github.com/emeraldjava/bhaawp/wiki/images/runner/edit-runner.PNG)
 
-	const BHAA_RUNNER_DATEOFBIRTH = 'bhaa_runner_dateofbirth';
-	const BHAA_RUNNER_COMPANY = 'bhaa_runner_company'; - hidden
-	const BHAA_RUNNER_NEWSLETTER = 'bhaa_runner_newsletter';
-	const BHAA_RUNNER_TEXTALERT = 'bhaa_runner_textalert';
-	const BHAA_RUNNER_MOBILEPHONE = 'bhaa_runner_mobilephone';
-	const BHAA_RUNNER_INSERTDATE = 'bhaa_runner_insertdate';
-	const BHAA_RUNNER_DATEOFRENEWAL = 'bhaa_runner_dateofrenewal';
-	const BHAA_RUNNER_TERMS_AND_CONDITIONS = 'bhaa_runner_terms_and_conditions';
+The main scenario is to update the membership status, standard and correct a spelling mistake in the name.
