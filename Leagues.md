@@ -23,11 +23,11 @@ Use the __category__ to control the current and most recent leagues
 1. Races To Score - how many races should be included
 2. Type - Individual or Team league
 
-![New League](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/new-leagues.PNG)
+![New League](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/new-league.PNG)
 
 ## Edit League
 
-![Edit Leagues](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/edit-leagues.PNG)
+![Edit Leagues](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/edit-league.PNG)
 
 ### Scoring - Individual Process
 
