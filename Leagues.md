@@ -2,15 +2,10 @@
 
 A BHAA league is a custom post type with a title and standard wordpress fields. We use the p2p to link events to a league. The custom actions allow us to populate, update and export the league data.
 
-Notes
-1. There are 8 individual divisions.
-2. There are 2 team divisions.
-3. A league can be of type Individual or Team.
-
 Action
 1. Delete - delete the data for this league
 2. Populate - recalculates the league positions. See the race CPT for the __Update League__ action.
-3. Export Top - Dumps the top ten in each division for a given league
+3. Export Top Ten - Dumps the top ten in each division for a given league
 
 ## List Leagues
 
@@ -20,14 +15,31 @@ Use the __category__ to control the current and most recent leagues
 
 ## Add League
 
-1. Races To Score - how many races should be included
-2. Type - Individual or Team league
+In general there are 4 leagues per year, with individual and team leagues for the summer and winter seasons.
+
+1. Name - follow the standard naming convention of the leagues.
+2. Races To Score - how many evnets should be included
+3. Type - Individual or Team league
 
 ![New League](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/new-league.PNG)
 
+## Link events
+
+See the 'Connected Events' elements on the bottom right. This allows you to link the events that count for this league.
+
+![Link Events to Leagues](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/league-link-event.PNG)
+
 ## Edit League
 
+It might be the case that an event is cancelled or added to a league.
+
 ![Edit Leagues](https://github.com/emeraldjava/bhaawp/wiki/images/leagues/edit-league.PNG)
+
+
+Notes
+1. There are 8 individual divisions.
+2. There are 2 team divisions.
+3. A league can be of type Individual or Team.
 
 ### Scoring - Individual Process
 
